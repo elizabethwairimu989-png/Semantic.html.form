@@ -69,6 +69,3 @@ If deployed via GitHub Pages:
 2. Enable GitHub Pages for the main branch
 3. Access the form via the provided GitHub Pages URL
 
-## Notes
-- This implementation focuses on semantic structure rather than visual appearance 
-
