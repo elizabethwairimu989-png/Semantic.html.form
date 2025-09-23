@@ -23,7 +23,7 @@ The user registration form is designed to collect comprehensive user information
 - Experience level
 - Birth month
 - Interests
-- Password (required with confirmation)
+- Password creation and confirmation 
 
 
 ### 4. Feedback and additional details 
@@ -36,7 +36,7 @@ The user registration form is designed to collect comprehensive user information
 
 ### Semantic HTML Principles
 - Used semantic HTML5 elements (`header`, `main`, `footer`, `nav`, `fieldset`, `legend`)
-- Applied proper document structure with logical content grouping
+- Applied proper document structure 
 - Implemented ARIA roles and attributes for enhanced accessibility
 
 ### Form Structure
@@ -54,7 +54,7 @@ The user registration form is designed to collect comprehensive user information
 ### Validation and User Experience
 - Applied HTML5 form validation attributes
 - Included helpful instructions for complex fields
-- Implemented appropriate input constraints and patterns
+- Implemented appropriate input type 
 
 ## How to Use/View the Form
 
@@ -70,5 +70,5 @@ If deployed via GitHub Pages:
 3. Access the form via the provided GitHub Pages URL
 
 ## Notes
-- This implementation focuses on semantic structure rather than visual styling
+- This implementation focuses on semantic structure rather than visual appearance 
 
