@@ -23,12 +23,12 @@ The user registration form is designed to collect comprehensive user information
 - Experience level
 - Birth month
 - Interests
-- - Password (required with confirmation)
+- Password (required with confirmation)
 
 
 ### 4. Feedback and additional details 
 - Tell us about yourself
-- Suggestions for e
+- Suggestions for improvement 
 
 ## File Structure
 
