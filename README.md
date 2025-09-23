@@ -9,19 +9,22 @@ The user registration form is designed to collect comprehensive user information
 ## Form Sections
 
 ### 1. Personal Information
-- Salutation (optional)
 - First name (required)
 - Last name (required)
 - Date of birth (required)
-- Gender identity (optional)
+- Email address 
+- Gender identity
+- Country
+- ZIP/Postal code
+- Preferred contact time 
 
-### 2. Contact Information
-- Email address (required with confirmation)
-- Phone number (optional)
-- Complete address information (required)
+### 2. Preferences and interests 
+- Favourite colour
+- Experience level
+- Birth month
+- Interests 
 
 ### 3. Account Settings
-- Username (required)
 - Password (required with confirmation)
 - Security question and answer (required)
 
