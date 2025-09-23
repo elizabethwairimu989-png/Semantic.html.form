@@ -22,17 +22,13 @@ The user registration form is designed to collect comprehensive user information
 - Favourite colour
 - Experience level
 - Birth month
-- Interests 
+- Interests
+- - Password (required with confirmation)
 
-### 3. Account Settings
-- Password (required with confirmation)
-- Security question and answer (required)
 
-### 4. Preferences
-- Preferred contact method
-- Communication preferences
-- Timezone and language settings
-- Additional comments
+### 4. Feedback and additional details 
+- Tell us about yourself
+- Suggestions for e
 
 ## File Structure
 
@@ -73,20 +69,6 @@ If deployed via GitHub Pages:
 2. Enable GitHub Pages for the main branch
 3. Access the form via the provided GitHub Pages URL
 
-## Browser Compatibility
-Compatible with all modern browsers that support HTML5 form elements, including:
-- Chrome 60+
-- Firefox 55+
-- Safari 10+
-- Edge 15+
-
 ## Notes
 - This implementation focuses on semantic structure rather than visual styling
-- The form includes client-side validation but requires server-side validation for production use
-- Accessibility features have been prioritized to ensure usability for all users
 
-## Future Enhancements
-- Server-side processing implementation
-- Enhanced client-side validation with JavaScript
-- Responsive design implementation
-- Multi-step form progression for longer forms
