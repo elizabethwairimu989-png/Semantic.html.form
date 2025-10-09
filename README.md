@@ -67,5 +67,111 @@ The user registration form is designed to collect comprehensive user information
 If deployed via GitHub Pages:
 1. Navigate to the repository settings
 2. Enable GitHub Pages for the main branch
-3. Access the form via the provided GitHub Pages URL
+3. Access the form via the provided GitHub Pages URL# 🎨 Form Styling Assignment
+
+## 📌 Project Overview
+This project is a **semantic HTML form** styled with **modern CSS**.  
+It demonstrates mastery of CSS properties including typography, layout, spacing, color management, responsive design, and interactive states.  
+
+---
+
+## 🖌 Styling Approach
+The CSS was structured to ensure readability, reusability, and maintainability:  
+- **CSS Variables** (`:root`) were used for color management, making it easy to update the palette.  
+- **Box Model Principles** were applied for consistent spacing (margins, padding, borders).  
+- **Flexbox** was used for checkbox and radio alignment.  
+- **Pseudo-classes** (`:hover`, `:focus`, `:active`) provide interactive feedback.  
+- **Transitions** ensure smooth state changes.  
+- **Media Queries** improve responsiveness on smaller screens.  
+
+---
+
+## 🎨 Color Palette
+
+**Primary Colors**
+- Primary Blue: `#2563eb`
+- Primary Dark: `#1e40af`
+- Primary Light: `#3b82f6`
+
+**Neutral Colors**
+- Background: `#f9fafb`
+- White: `#ffffff`
+- Text Dark: `#1f2937`
+- Text Light: `#6b7280`
+- Border: `#d1d5db`
+- Border Focus: `#2563eb`
+
+**Status Colors**
+- Success: `#10b981`
+- Error: `#ef4444`
+- Warning: `#f59e0b`
+
+**Accent Colors**
+- Accent Purple: `#8b5cf6`
+- Accent Pink: `#ec4899`
+
+---
+
+## 📝 Design Decisions
+- **Form Container**: Centered on the page, with max-width `600px`, white background, padding, rounded corners, and box-shadow for visual depth.  
+- **Typography**: Clear hierarchy with bold headings, medium-weight labels, and lighter placeholder text.  
+- **Inputs**: Full-width, padded, rounded corners with border & shadow focus indicators.  
+- **Buttons**: Submit uses the primary color scheme (blue), reset uses the accent scheme (purple/pink). Both include hover and active states.  
+- **Fieldsets**: Group related inputs with borders, legends styled for hierarchy.  
+- **Checkboxes & Radios**: Aligned using flexbox, enlarged slightly for accessibility.  
+- **Responsive**: On small screens, inputs remain full width and checkboxes stack vertically.  
+
+---
+
+## ✨ Features Implemented
+- ✅ CSS variables for maintainable theming  
+- ✅ Custom form container with shadow and rounded corners  
+- ✅ Styled text inputs, selects, textareas, file upload, and date/time inputs  
+- ✅ Custom hover, focus, and active states with transitions  
+- ✅ Flexbox alignment for checkboxes and radio buttons  
+- ✅ Consistent typography and placeholder styling  
+- ✅ Responsive design for mobile usability  
+
+---
+
+## 🖼️ Screenshots of Styled Form
+
+### Personal Information Section
+![Screenshot - Personal Info](screenshots/personal-info.png)  
+*Styled inputs for name, email, date of birth, age, gender, and profile photo upload.*
+
+---
+
+### Contact & Address Section
+![Screenshot - Contact Info](screenshots/contact-info.png)  
+*Styled inputs for email, phone, website, address, city, country, ZIP code, and contact time.*
+
+---
+
+### Preferences & Interests
+![Screenshot - Preferences](screenshots/preferences.png)  
+*Dropdowns for favourite color, experience, and multiple select for interests, plus styled password fields.*
+
+---
+
+### Feedback Section
+![Screenshot - Feedback](screenshots/feedback.png)  
+*Textarea fields styled consistently with other inputs, with placeholder text and focus states.*
+
+---
+
+### Checkboxes & Buttons
+![Screenshot - Buttons](screenshots/buttons.png)  
+*Checkboxes and reset/submit buttons styled with hover/active states. Reset uses accent colors, submit uses primary colors.*
+
+---
+
+## 🌍 Browser Compatibility
+Tested in:  
+- Google Chrome ✅  
+- Mozilla Firefox ✅  
+- Microsoft Edge ✅  
+  
+
+
 
