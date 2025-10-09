@@ -134,38 +134,6 @@ The CSS was structured to ensure readability, reusability, and maintainability:
 
 ---
 
-## 🖼️ Screenshots of Styled Form
-
-### Personal Information Section
-![Screenshot - Personal Info](screenshots/personal-info.png)  
-*Styled inputs for name, email, date of birth, age, gender, and profile photo upload.*
-
----
-
-### Contact & Address Section
-![Screenshot - Contact Info](screenshots/contact-info.png)  
-*Styled inputs for email, phone, website, address, city, country, ZIP code, and contact time.*
-
----
-
-### Preferences & Interests
-![Screenshot - Preferences](screenshots/preferences.png)  
-*Dropdowns for favourite color, experience, and multiple select for interests, plus styled password fields.*
-
----
-
-### Feedback Section
-![Screenshot - Feedback](screenshots/feedback.png)  
-*Textarea fields styled consistently with other inputs, with placeholder text and focus states.*
-
----
-
-### Checkboxes & Buttons
-![Screenshot - Buttons](screenshots/buttons.png)  
-*Checkboxes and reset/submit buttons styled with hover/active states. Reset uses accent colors, submit uses primary colors.*
-
----
-
 ## 🌍 Browser Compatibility
 Tested in:  
 - Google Chrome ✅  
