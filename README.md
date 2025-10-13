@@ -133,6 +133,16 @@ The CSS was structured to ensure readability, reusability, and maintainability:
 - ✅ Responsive design for mobile usability  
 
 ---
+## 🖼️ Screenshots of Styled Form
+
+### Personal Information Section
+![Screenshot - Personal Info](screenshots/personal-info.png)
+
+### Contact & Address Section
+![Screenshot - Contact Info](screenshots/contact-info.png)
+
+### Preferences & Buttons
+![Screenshot - Buttons](screenshots/buttons.png)
 
 ## 🌍 Browser Compatibility
 Tested in:  
